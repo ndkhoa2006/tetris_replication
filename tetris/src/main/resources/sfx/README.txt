@@ -1,0 +1,1 @@
+Place your bgm.wav file here and ensure it is on the classpath as /sfx/bgm.wav
